@@ -4,6 +4,7 @@
 4kvideodownloader
 4kvideodownloaderplus
 8x8
+aapconfigurationhelper
 abetterfinderattributes7
 abetterfinderrename11
 abetterfinderrename12
@@ -25,6 +26,7 @@ adobedigitaleditions
 adobereaderdc
 adobereaderdc-install
 adobereaderdc-update
+aegisub
 affinityapp
 affinitydesigner2
 affinityphoto2
@@ -89,6 +91,7 @@ archaeology
 archimate
 archiwareb2go
 archiwarepst
+arctic
 arduinoide
 arq7
 arturiamcc
@@ -270,6 +273,9 @@ codemeter
 coderunner
 codex
 colourcontrastanalyser
+comet
+comfyui
+commandpost
 conductor
 connectfonts
 container
@@ -330,8 +336,10 @@ discordcanary
 diskdrill
 diskspace
 displaylinkmanager
+displaynote
 docker
 dockersbx
+dockside
 dockutil
 doctolib
 domzilla-caffeine
@@ -368,6 +376,8 @@ eclipsetemurin21
 eclipsetemurin25
 eclipsetemurin8
 ecosiabrowser
+editready
+edits
 editshare-connect
 editshare-flowstory
 egnyte
@@ -379,6 +389,7 @@ element
 elevate24
 elgatocamerahub
 elgatostreamdeck
+elgatostudio
 emacs
 emdash
 enpass
@@ -416,6 +427,7 @@ filemakerpro20
 filemakerpro21
 filemakerpro22
 filemakerpro26
+fileopen
 filmlab
 finalcutprocontent
 finaldraft11
@@ -443,6 +455,7 @@ focusritecontrol2
 fontagent10
 fontbase
 fontexplorer
+foolcat
 forel
 fork
 foxitpdfeditor
@@ -452,6 +465,7 @@ freeplane
 front
 fsmonitor
 fujifilmwebcam
+fxfactory
 garminaviationdatabasemanager
 garminbasecamp
 garminexpress
@@ -461,6 +475,7 @@ gather2
 gathertown
 gdevelop
 geneiousprime
+genesyscloud
 gentilhomme
 gephi
 gfxcardstatus
@@ -508,6 +523,8 @@ grandperspective
 granola
 graphicconverter10
 grasshopper
+grokbot
+grokbuild
 grooveomnidialerenterpriseedition
 guardianbrowser
 guardlydata
@@ -541,7 +558,7 @@ hyper
 i1profiler
 ibarcoder
 ibmaspera
-ibmasperaconnect
+ibmdatashift
 ibmnotifier
 ice
 icons
@@ -566,6 +583,7 @@ infiniteprecalculus
 inkscape
 inmusicsoftwarecenter
 insomnia
+insta360studio
 installomator
 installomator_theile
 installomatormate
@@ -629,10 +647,12 @@ jumpdesktop
 jumper
 jupyterlab
 kaleidoscope
+kalturacapture
 kap
 karabinerelements
 kdrive
 keepassxc
+keepercommander
 keeperpasswordmanager
 keepingyouawake
 keka
@@ -657,6 +677,7 @@ korgsoftwarepass
 krisp
 krita
 labchartreader8
+labellive
 lastpass
 lastpassdesktop
 latexit
@@ -681,6 +702,7 @@ linearmouse
 littlekeebo
 livereplayer
 lmstudio
+lockdownbrowser
 logighub
 logioptions
 logitechghub
@@ -717,6 +739,7 @@ mactracker
 macusb
 macvector
 magicbullet
+magictoolbox
 magnolia
 mailmate
 mailtooutlook
@@ -734,6 +757,7 @@ maxcycling74
 maxonapp
 maxqda24
 maxqda26
+mdmreportingtool
 mdmwatchdog
 meetingbar
 meistertask
@@ -874,6 +898,7 @@ obsbotwebcam
 obsidian
 obsioscamera
 odrive
+offshoot
 oktaverify
 ollama
 omnidisksweeper
@@ -951,6 +976,7 @@ pop
 popsql
 portingkit
 postgresapp
+postlab
 postman
 powermonitor
 pppcutility
@@ -982,6 +1008,7 @@ pulsar
 pycharmce
 pymol
 python
+qfinderpro
 qgis-pr
 qgisltr
 qlab
@@ -1004,6 +1031,7 @@ reaper
 recordist
 rectangle
 redcanarymacmonitor
+redcinexpro
 redgiant
 redisinsight
 redshift
@@ -1024,10 +1052,12 @@ rhino7
 rhino8
 ricohpsprinters
 ricohtheta
+rightfont
 ringcentralapp
 ringcentralclassicapp
 ringcentralmeetings
 ringcentralphone
+rive
 riversidestudio
 rocket
 rocketchat
@@ -1062,6 +1092,7 @@ sdnotary
 sdnotary2
 seconddisplay
 secretive
+securecrt
 selfcontrol
 sequelace
 sequelpro
@@ -1131,6 +1162,7 @@ sqlprostudio
 sshfs
 stackfield
 starface10x
+starface11x
 starface90x
 starface91x
 stats
@@ -1145,6 +1177,7 @@ subethaedit
 sublimemerge
 sublimetext
 suitestudio
+sumb
 sunsama
 supercollider
 superhuman
@@ -1190,6 +1223,7 @@ teladocproviderinstaller
 telegram
 tembo
 tencentmeeting
+tentaclesyncstudio
 termius
 tesseraremote
 testnav
@@ -1206,6 +1240,7 @@ thinlincclient
 thirdpartypatcher
 thonny
 thoriumreader
+threatdragon
 thunderbird
 thunderbird_intl
 thunderbirdesr
@@ -1220,6 +1255,7 @@ toonboomharmonypremium2024
 toonboomharmonypremium2025
 toonboomstoryboardpro2024
 toonboomstoryboardpro2025
+toonboomstoryboardpro2027
 topazgigapixel
 topazgigapixelai
 topazphoto
@@ -1231,6 +1267,7 @@ torbrowser
 tortalk_en
 tortalk_se
 touchdesigner
+tourboxconsole
 tower
 transfer
 transmit5
@@ -1286,6 +1323,7 @@ vlc
 vmwarefusion
 vmwarehorizonclient
 vncconnect
+vocevistapro
 vocevistavideopro
 vonagebusiness
 vorssaint
